@@ -355,6 +355,8 @@
   .shot.desk img{aspect-ratio:4/3;object-fit:cover;object-position:top;}
   .shot.mob img{aspect-ratio:9/17;object-fit:cover;object-position:top;border-radius:16px;}
   .ba{display:grid;grid-template-columns:1fr 36px 1fr;gap:10px;align-items:start;}
+  /* "Before" shots are short, wide captures: show them whole instead of cropping the sides. */
+  .shot.before-shot img{aspect-ratio:auto;object-fit:contain;}
   .ba .pair{grid-template-columns:1fr 92px;gap:10px;}
   .ba-head{font-size:12.5px;font-weight:800;letter-spacing:0.6px;text-transform:uppercase;color:var(--grey);margin-bottom:10px;}
   .ba-head.after{color:var(--green);}
@@ -408,7 +410,7 @@
   <div class="wrap">
     <div class="tag" data-i18n="x.tag">Examples</div>
     <h1 data-i18n="x.h1">See what your homepage could look like.</h1>
-    <p class="lead" data-i18n="x.lead">One real website we built, plus two concept designs for made-up businesses in Dalarna. No jargon, just before and after.</p>
+    <p class="lead" data-i18n="x.lead">One real website we built, plus two concept designs for made-up businesses in Dalarna. Before and after, with what changed.</p>
   </div>
 </section>
 
@@ -448,7 +450,7 @@
     <div class="ba">
       <div class="ba-col">
         <div class="ba-head" data-i18n="x.before">Before</div>
-        <div class="pair"><figure class="shot desk"><a href="/examples/img/cafe-before-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/cafe-before-desktop.webp" width="1200" height="791" loading="lazy" decoding="async" alt="Old café homepage on desktop, before" data-i18n-alt="alt.cbd"></a></figure><figure class="shot mob"><a href="/examples/img/cafe-before-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/cafe-before-mobile.webp" width="600" height="659" loading="lazy" decoding="async" alt="Old café homepage on mobile, before" data-i18n-alt="alt.cbm"></a></figure></div>
+        <div class="pair"><figure class="shot before-shot desk"><a href="/examples/img/cafe-before-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/cafe-before-desktop.webp" width="984" height="607" loading="lazy" decoding="async" alt="Old café homepage on desktop, before" data-i18n-alt="alt.cbd"></a></figure><figure class="shot before-shot mob"><a href="/examples/img/cafe-before-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/cafe-before-mobile.webp" width="390" height="607" loading="lazy" decoding="async" alt="Old café homepage on mobile, before" data-i18n-alt="alt.cbm"></a></figure></div>
       </div>
       <div class="ba-arrow" aria-hidden="true">→</div>
       <div class="ba-col after">
@@ -474,12 +476,12 @@
     <div class="ba">
       <div class="ba-col">
         <div class="ba-head" data-i18n="x.before">Before</div>
-        <div class="pair"><figure class="shot desk"><a href="/examples/img/camping-before-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-before-desktop.webp" width="1200" height="791" loading="lazy" decoding="async" alt="Old café homepage on desktop, before" data-i18n-alt="alt.cbd"></a></figure><figure class="shot mob"><a href="/examples/img/camping-before-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-before-mobile.webp" width="600" height="659" loading="lazy" decoding="async" alt="Old café homepage on mobile, before" data-i18n-alt="alt.cbm"></a></figure></div>
+        <div class="pair"><figure class="shot before-shot desk"><a href="/examples/img/camping-before-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-before-desktop.webp" width="1000" height="536" loading="lazy" decoding="async" alt="Old campsite homepage on desktop, before" data-i18n-alt="alt.kbd"></a></figure><figure class="shot before-shot mob"><a href="/examples/img/camping-before-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-before-mobile.webp" width="390" height="536" loading="lazy" decoding="async" alt="Old campsite homepage on mobile, before" data-i18n-alt="alt.kbm"></a></figure></div>
       </div>
       <div class="ba-arrow" aria-hidden="true">→</div>
       <div class="ba-col after">
         <div class="ba-head after" data-i18n="x.after">After: concept</div>
-        <div class="pair"><figure class="shot desk"><a href="/examples/img/camping-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-desktop.webp" width="1200" height="1389" loading="lazy" decoding="async" alt="New café homepage concept on desktop" data-i18n-alt="alt.cad"></a></figure><figure class="shot mob"><a href="/examples/img/camping-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-mobile.webp" width="390" height="2516" loading="lazy" decoding="async" alt="New café homepage concept on mobile" data-i18n-alt="alt.cam"></a></figure></div>
+        <div class="pair"><figure class="shot desk"><a href="/examples/img/camping-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-desktop.webp" width="1200" height="1522" loading="lazy" decoding="async" alt="New campsite homepage concept on desktop" data-i18n-alt="alt.kad"></a></figure><figure class="shot mob"><a href="/examples/img/camping-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-mobile.webp" width="390" height="3048" loading="lazy" decoding="async" alt="New campsite homepage concept on mobile" data-i18n-alt="alt.kam"></a></figure></div>
         <a class="concept-link" href="/examples/camping/" target="_blank" rel="noopener" data-i18n="x.view">Open the concept →</a>
       </div>
     </div>
@@ -524,7 +526,7 @@ const translations = {
   "cta.book": "Book a free call",
   "x.tag": "Examples",
   "x.h1": "See what your homepage could look like.",
-  "x.lead": "One real website we built, plus two concept designs for made-up businesses in Dalarna. No jargon, just before and after.",
+  "x.lead": "One real website we built, plus two concept designs for made-up businesses in Dalarna. Before and after, with what changed.",
   "x.real": "Real work",
   "x.concept": "Concept design",
   "x.e1t": "Esto Singularis",
@@ -575,8 +577,8 @@ const translations = {
   "footer.terms": "Villkor",
   "cta.book": "Boka ett gratis samtal",
   "x.tag": "Exempel",
-  "x.h1": "Se hur er startsida skulle kunna se ut.",
-  "x.lead": "En riktig webbplats som vi har byggt, plus två konceptskisser för påhittade företag i Dalarna. Inget krångel, bara före och efter.",
+  "x.h1": "Se hur din startsida skulle kunna se ut.",
+  "x.lead": "En riktig webbplats som vi har byggt, plus två konceptskisser för påhittade företag i Dalarna. Före och efter, och vad som blev bättre.",
   "x.real": "Riktigt uppdrag",
   "x.concept": "Konceptskiss",
   "x.e1t": "Esto Singularis",
@@ -584,14 +586,14 @@ const translations = {
   "x.e1d": "En webbshop för streetwear i begränsad upplaga, byggd som en tydlig väg från första bilden till kassan.",
   "x.e1l1": "En tydlig första skärm med en enda knapp: Shop Drop 01",
   "x.e1l2": "Varje design visar pris och hur många som finns kvar",
-  "x.e1l3": "Fungerar i mobilen, med shop, eget designuppdrag och FAQ ett tryck bort",
+  "x.e1l3": "Fungerar i mobilen, med shop, egen design och FAQ ett tryck bort",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "Besök estosingularis.com →",
   "x.e2t": "Kurbitscaféet",
   "x.e2s": "Kafé och bageri i Dalarna · påhittat företag",
   "x.e2l1": "Öppettiderna syns direkt högst upp, i stället för ”se Facebook”",
   "x.e2l2": "Menyn med priser, läsbar utan att zooma",
-  "x.e2l3": "En knapp för att ringa och beställa, och en layout som passar mobilen",
+  "x.e2l3": "En knapp för att ringa och beställa, och en layout som fungerar i mobilen",
   "x.e3t": "Lavhedens Camping & Stugor",
   "x.e3s": "Camping och stugor i Dalarna · påhittat företag",
   "x.e3l1": "En tydlig ”Boka nu”-knapp på varje skärm",
@@ -600,8 +602,8 @@ const translations = {
   "x.before": "Före",
   "x.after": "Efter: konceptskiss",
   "x.note": "Kaféet och campingen är påhittade för den här sidan. Det är konceptskisser, inte kunduppdrag.",
-  "x.ctah": "Vill ni se en skiss på er egen startsida?",
-  "x.ctap": "Boka ett gratis samtal på en timme, eller svara bara på mitt mejl. Jag visar ärligt vad jag skulle ändra.",
+  "x.ctah": "Vill du se en skiss på din egen startsida?",
+  "x.ctap": "Boka ett gratis samtal på en timme, eller svara bara på mitt mejl. Jag säger rakt ut vad jag skulle ändra.",
   "alt.e1d": "Esto Singularis webbshop på en datorskärm",
   "alt.e1m": "Esto Singularis webbshop i en mobil",
   "alt.cbd": "Gammal kaféstartsida på dator, före",
@@ -627,8 +629,8 @@ const translations = {
   "footer.terms": "Voorwaarden",
   "cta.book": "Boek een gratis gesprek",
   "x.tag": "Voorbeelden",
-  "x.h1": "Bekijk hoe jullie startpagina eruit zou kunnen zien.",
-  "x.lead": "Eén echte website die we hebben gebouwd, plus twee conceptontwerpen voor verzonnen bedrijven in Dalarna. Geen jargon, gewoon voor en na.",
+  "x.h1": "Bekijk hoe je startpagina eruit zou kunnen zien.",
+  "x.lead": "Eén echte website die we hebben gebouwd, plus twee conceptontwerpen voor verzonnen bedrijven in Dalarna. Voor en na, en wat er beter werd.",
   "x.real": "Echt werk",
   "x.concept": "Conceptontwerp",
   "x.e1t": "Esto Singularis",
@@ -679,8 +681,8 @@ const translations = {
   "footer.terms": "AGB",
   "cta.book": "Kostenloses Gespräch buchen",
   "x.tag": "Beispiele",
-  "x.h1": "So könnte eure Startseite aussehen.",
-  "x.lead": "Eine echte Website, die wir gebaut haben, plus zwei Konzeptentwürfe für erfundene Betriebe in Dalarna. Kein Fachjargon, einfach vorher und nachher.",
+  "x.h1": "So könnte deine Startseite aussehen.",
+  "x.lead": "Eine echte Website, die wir gebaut haben, plus zwei Konzeptentwürfe für erfundene Betriebe in Dalarna. Vorher und nachher, und was besser wurde.",
   "x.real": "Echte Arbeit",
   "x.concept": "Konzeptentwurf",
   "x.e1t": "Esto Singularis",
@@ -704,8 +706,8 @@ const translations = {
   "x.before": "Vorher",
   "x.after": "Nachher: Konzeptentwurf",
   "x.note": "Das Café und der Campingplatz wurden für diese Seite erfunden. Es sind Konzeptentwürfe, keine Kundenarbeiten.",
-  "x.ctah": "Möchtet ihr eine Skizze eurer eigenen Startseite sehen?",
-  "x.ctap": "Bucht ein kostenloses einstündiges Gespräch oder antwortet einfach auf meine E-Mail. Ich zeige euch ehrlich, was ich ändern würde.",
+  "x.ctah": "Möchtest du eine Skizze deiner eigenen Startseite sehen?",
+  "x.ctap": "Buche ein kostenloses einstündiges Gespräch oder antworte einfach auf meine E-Mail. Ich zeige dir ehrlich, was ich ändern würde.",
   "alt.e1d": "Esto Singularis Webshop auf einem Desktop-Bildschirm",
   "alt.e1m": "Esto Singularis Webshop auf einem Smartphone",
   "alt.cbd": "Alte Café-Startseite am Desktop, vorher",
