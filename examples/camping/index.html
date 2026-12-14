@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Lavhedens Camping &amp; Stugor – vid sjön i Dalarna (konceptskiss)</title>
+<style>
+  :root{--pine:#1f4d3a;--pine-dark:#143527;--lake:#3d7c9e;--sand:#f6f1e6;--ink:#1d2622;--muted:#5d6b64;--amber:#e0a33a;--line:#e2dccb;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  .topbar{background:var(--pine-dark);color:#e6f0ea;font-size:13.5px;text-align:center;padding:7px 12px}
+  header{border-bottom:1px solid var(--line);background:#fff}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:16px}
+  .logo{font-size:21px;font-weight:800;color:var(--pine);text-decoration:none;display:flex;align-items:center;gap:9px}
+  .logo svg{width:32px;height:32px}
+  .links{display:flex;gap:26px;font-size:15px;font-weight:600}
+  .links a{text-decoration:none}
+  .btn{display:inline-block;background:var(--amber);color:#2a2008;padding:12px 22px;border-radius:8px;font-weight:800;font-size:15px;text-decoration:none;white-space:nowrap}
+  .btn.dark{background:var(--pine);color:#fff}
+  .hero{position:relative;color:#fff;overflow:hidden}
+  .hero svg.bg{position:absolute;inset:0;width:100%;height:100%}
+  .hero .wrap{position:relative;padding-top:90px;padding-bottom:100px}
+  .hero .eyebrow{font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#f3d38a}
+  .hero h1{font-size:54px;line-height:1.05;margin:12px 0 16px;max-width:640px;letter-spacing:-1px}
+  .hero p{font-size:19px;max-width:540px;color:#eef5f0}
+  .hero-btns{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+  .btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:2px solid #fff}
+  section{padding:60px 0}
+  h2{font-size:32px;color:var(--pine);text-align:center;margin-bottom:8px;letter-spacing:-.5px}
+  .lead{text-align:center;color:var(--muted);margin-bottom:32px;font-size:17px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+  .card svg{display:block;width:100%;height:150px}
+  .card .c{padding:20px}
+  .card h3{font-size:19px;color:var(--pine);margin-bottom:6px}
+  .card p{font-size:15px;color:var(--muted)}
+  .card .price{display:inline-block;margin-top:10px;font-weight:800;color:var(--ink)}
+  .band{background:var(--sand)}
+  .info{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:20px}
+  .box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+  .box h3{color:var(--pine);font-size:20px;margin-bottom:10px}
+  .box table{width:100%;border-collapse:collapse;font-size:15px}
+  .box td{padding:4px 0}
+  .box td:last-child{text-align:right;font-weight:600}
+  .box p{font-size:15px;color:var(--muted)}
+  .box ul{list-style:none;font-size:15px}
+  .box li{padding:3px 0}
+  .box li::before{content:"✓ ";color:var(--pine);font-weight:800}
+  footer{background:var(--pine-dark);color:#d9e7df;text-align:center;padding:26px 0;font-size:13.5px}
+  @media(max-width:760px){
+    .links{display:none}
+    .hero .wrap{padding-top:56px;padding-bottom:64px}
+    .hero h1{font-size:36px}
+    .cards,.info{grid-template-columns:1fr}
+    nav .btn{padding:10px 16px;font-size:14px}
+    .logo{font-size:18px}
+  }
+</style>
+</head>
+<body>
+<div class="topbar">Receptionen öppen 08–20 · Incheckning från 14 · Boka stuga online eller ring oss</div>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1f4d3a"/><path d="M20 7l8 13h-5l6 10H11l6-10h-5z" fill="#e6f0ea"/><rect x="18.5" y="29" width="3" height="5" fill="#e0a33a"/></svg>Lavhedens Camping &amp; Stugor</a>
+  <div class="links"><a href="#boende">Boende</a><a href="#info">Säsong &amp; priser</a><a href="#info">Kontakt</a></div>
+  <a class="btn" href="#info">Boka nu</a>
+</nav></div></header>
+
+<div class="hero">
+  <svg class="bg" viewBox="0 0 1366 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b5f7a"/><stop offset="1" stop-color="#7fb0c4"/></linearGradient></defs>
+    <rect width="1366" height="520" fill="url(#sky)"/>
+    <circle cx="1120" cy="120" r="54" fill="#f3d38a" opacity=".9"/>
+    <path d="M0 250 L200 150 L380 240 L600 130 L820 240 L1040 160 L1240 240 L1366 190 L1366 520 L0 520Z" fill="#2f6a52"/>
+    <path d="M0 300 L260 230 L520 300 L800 220 L1080 300 L1366 250 L1366 520 L0 520Z" fill="#1f4d3a"/>
+    <path d="M0 360 C300 340 600 380 900 355 C1100 340 1250 360 1366 350 L1366 520 L0 520Z" fill="#3d7c9e"/>
+    <path d="M0 440 C400 420 800 455 1366 430 L1366 520 L0 520Z" fill="#346c8a"/>
+    <g fill="#143527"><path d="M980 300l30-70 30 70z"/><path d="M1010 250l26-60 26 60z"/></g>
+    <g><path d="M150 345l55-45 55 45z" fill="#8e2f2a"/><rect x="165" y="345" width="80" height="45" fill="#a33a33"/><rect x="195" y="360" width="20" height="30" fill="#f6f1e6"/></g>
+  </svg>
+  <div class="wrap">
+    <div class="eyebrow">Camping &amp; stugor vid sjön · Dalarna</div>
+    <h1>Vakna vid vattnet. Somna under stjärnorna.</h1>
+    <p>Sjönära husvagnsplatser, röda stugor med egen veranda och en badplats 50 meter från receptionen.</p>
+    <div class="hero-btns"><a class="btn" href="#info">Boka din plats</a><a class="btn ghost" href="#boende">Se boende &amp; priser</a></div>
+  </div>
+</div>
+
+<section id="boende"><div class="wrap">
+  <h2>Välj ditt boende</h2>
+  <p class="lead">Priser per natt. Ström ingår på alla husvagnsplatser.</p>
+  <div class="cards">
+    <div class="card"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice"><rect width="340" height="150" fill="#cfe3d6"/><circle cx="280" cy="40" r="22" fill="#f3d38a"/><path d="M0 100 L340 90 L340 150 L0 150Z" fill="#7fae8b"/><rect x="90" y="62" width="120" height="50" rx="12" fill="#f6f1e6" stroke="#1f4d3a" stroke-width="3"/><rect x="120" y="74" width="28" height="20" fill="#3d7c9e"/><circle cx="115" cy="114" r="9" fill="#1d2622"/><circle cx="190" cy="114" r="9" fill="#1d2622"/></svg>
+      <div class="c"><h3>Husvagnsplats</h3><p>Stor plats vid sjön med el, nära servicehus och badplats.</p><div class="price">från 320 kr / natt</div></div></div>
+    <div class="card"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice"><rect width="340" height="150" fill="#d8e8ef"/><path d="M0 110 L340 100 L340 150 L0 150Z" fill="#7fae8b"/><path d="M100 70l70-45 70 45z" fill="#6d211d"/><rect x="115" y="70" width="110" height="55" fill="#8e2f2a"/><rect x="158" y="88" width="24" height="37" fill="#f6f1e6"/><rect x="126" y="82" width="22" height="20" fill="#f6f1e6"/><rect x="192" y="82" width="22" height="20" fill="#f6f1e6"/></svg>
+      <div class="c"><h3>Stuga för 4</h3><p>Röd stuga med två sovrum, pentry och veranda mot vattnet.</p><div class="price">från 890 kr / natt</div></div></div>
+    <div class="card"><svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice"><rect width="340" height="150" fill="#e7efd8"/><path d="M0 115 L340 105 L340 150 L0 150Z" fill="#7fae8b"/><path d="M110 115 L170 40 L230 115Z" fill="#e0a33a"/><path d="M170 40 L170 115 L230 115Z" fill="#c98c28"/><path d="M155 115 L170 85 L185 115Z" fill="#143527"/></svg>
+      <div class="c"><h3>Tältplats</h3><p>Gräs nära stranden, med tillgång till kök och dusch.</p><div class="price">från 180 kr / natt</div></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="info"><div class="wrap">
+  <h2>Säsong, service &amp; kontakt</h2>
+  <p class="lead">Allt du behöver veta innan du bokar.</p>
+  <div class="info">
+    <div class="box"><h3>Säsong &amp; öppettider</h3><table>
+      <tr><td>Säsong</td><td>1 maj – 30 sep</td></tr>
+      <tr><td>Reception</td><td>08–20</td></tr>
+      <tr><td>Incheckning</td><td>från 14</td></tr>
+      <tr><td>Utcheckning</td><td>senast 11</td></tr>
+    </table></div>
+    <div class="box"><h3>På plats</h3><ul><li>Badplats och brygga</li><li>Servicehus med kök och dusch</li><li>Kanot- och cykeluthyrning</li><li>Hundvänligt</li><li>Gratis wifi</li></ul></div>
+    <div class="box"><h3>Boka &amp; kontakta oss</h3><p>Boka online på två minuter, eller ring receptionen så hjälper vi dig.</p><p style="margin-top:14px"><a class="btn dark" href="#info">Boka online</a></p><p style="margin-top:10px">Telefon 000-000 00 00 · info@example.com</p></div>
+  </div>
+</div></section>
+
+<footer>Lavhedens Camping &amp; Stugor · Dalarna · Konceptskiss av Bluuth – påhittad camping, inte ett riktigt företag</footer>
+</body>
+</html>
