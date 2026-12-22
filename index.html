@@ -368,6 +368,48 @@
   </div>
 </section>
 
+<!-- HIDDEN FOR LAUNCH (26 Oct 2026): the "Client work" section is empty
+     (portal showcase API returns no projects). Remove style="display:none"
+     once there is real client work to show. Note: the showcase JS below will
+     still fill the grids, but the whole section stays hidden until this is removed. -->
+<section id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="tag" data-i18n="work.tag">Client work</div>
+      <h2 data-i18n="work.h2">Businesses we're building for.</h2>
+    </div>
+
+    <!-- SUGGESTION: keep this Trustpilot widget hidden until the profile has real
+         reviews; an empty star widget hurts more than it helps. (It is currently
+         hidden anyway because the whole #work section is display:none.) -->
+    <!-- Trustpilot TrustBox widget - Mini review count/star rating.
+         Business unit id belongs to the Bluuth Trustpilot profile
+         (bluuth.com). Sits between "In progress" and "Delivered" so
+         it's visible regardless of whether client work is featured yet. -->
+    <!-- HIDDEN (29 Oct 2026) until real reviews exist; restore by un-commenting:
+    <div class="trustpilot-widget" data-locale="en-US" data-template-id="5419b6a8b0d04a076446a9ad" data-businessunit-id="6a644755fb7d067dbf18400f" data-style-height="24px" data-style-width="100%" style="margin-bottom:40px;">
+      <a href="https://www.trustpilot.com/review/bluuth.com" target="_blank" rel="noopener">Trustpilot</a>
+    </div>
+    -->
+
+    <div id="workCurrentBlock" style="margin-bottom:40px;">
+      <h3 class="work-subhead" data-i18n="work.current">Current projects</h3>
+      <div class="work-grid" id="workCurrentGrid">
+        <a class="work-card work-link" href="https://estosingularis.com" target="_blank" rel="noopener noreferrer">
+          <img class="wlogo" src="img/esto-singularis-logo.svg" alt="Esto Singularis" width="56" height="56" loading="lazy" style="display:block;width:56px;height:56px;border-radius:12px;margin:0 auto 14px;box-shadow:0 2px 8px rgba(0,0,0,.15)">
+          <div class="wmark">ESTO SINGULARIS</div>
+          <div class="wservice" data-i18n="work.esto.s">Clothing brand website &amp; online shop (WordPress + WooCommerce)</div>
+          <div class="wvisit" data-i18n="work.esto.v">Visit estosingularis.com →</div>
+        </a>
+      </div>
+    </div>
+    <div id="workFinishedBlock" style="display:none;">
+      <h3 class="work-subhead" data-i18n="work.finished">Delivered</h3>
+      <div class="work-grid" id="workFinishedGrid"></div>
+    </div>
+  </div>
+</section>
+
 <section class="promise-strip">
   <div class="wrap">
     <div class="promise-grid">
@@ -415,47 +457,6 @@
         <li data-i18n="about.li4">Everything we build is your property — we only handle the maintenance</li>
         <li data-i18n="about.li5">Free 1-hour discovery call before you commit to anything</li>
       </ul>
-    </div>
-  </div>
-</section>
-
-<!-- HIDDEN FOR LAUNCH (26 Oct 2026): the "Client work" section is empty
-     (portal showcase API returns no projects). Remove style="display:none"
-     once there is real client work to show. Note: the showcase JS below will
-     still fill the grids, but the whole section stays hidden until this is removed. -->
-<section id="work">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="tag" data-i18n="work.tag">Client work</div>
-      <h2 data-i18n="work.h2">Businesses we're building for.</h2>
-    </div>
-
-    <!-- SUGGESTION: keep this Trustpilot widget hidden until the profile has real
-         reviews; an empty star widget hurts more than it helps. (It is currently
-         hidden anyway because the whole #work section is display:none.) -->
-    <!-- Trustpilot TrustBox widget - Mini review count/star rating.
-         Business unit id belongs to the Bluuth Trustpilot profile
-         (bluuth.com). Sits between "In progress" and "Delivered" so
-         it's visible regardless of whether client work is featured yet. -->
-    <!-- HIDDEN (29 Oct 2026) until real reviews exist; restore by un-commenting:
-    <div class="trustpilot-widget" data-locale="en-US" data-template-id="5419b6a8b0d04a076446a9ad" data-businessunit-id="6a644755fb7d067dbf18400f" data-style-height="24px" data-style-width="100%" style="margin-bottom:40px;">
-      <a href="https://www.trustpilot.com/review/bluuth.com" target="_blank" rel="noopener">Trustpilot</a>
-    </div>
-    -->
-
-    <div id="workCurrentBlock" style="margin-bottom:40px;">
-      <h3 class="work-subhead" data-i18n="work.current">Current projects</h3>
-      <div class="work-grid" id="workCurrentGrid">
-        <a class="work-card work-link" href="https://estosingularis.com" target="_blank" rel="noopener noreferrer">
-          <div class="wmark">ESTO SINGULARIS</div>
-          <div class="wservice" data-i18n="work.esto.s">Clothing brand website &amp; online shop (WordPress + WooCommerce)</div>
-          <div class="wvisit" data-i18n="work.esto.v">Visit estosingularis.com →</div>
-        </a>
-      </div>
-    </div>
-    <div id="workFinishedBlock" style="display:none;">
-      <h3 class="work-subhead" data-i18n="work.finished">Delivered</h3>
-      <div class="work-grid" id="workFinishedGrid"></div>
     </div>
   </div>
 </section>
