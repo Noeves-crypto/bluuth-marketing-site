@@ -160,15 +160,20 @@
   .about-card li::before{content:"✓";color:var(--green-bright);font-weight:900;}
 
   /* CLIENT WORK */
-  .work-subhead{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:0.5px;color:var(--green);margin-bottom:16px;}
-  .work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:18px;}
+  .work-subhead{text-align:center;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:0.5px;color:var(--green);margin-bottom:16px;}
+  .work-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
   .work-card{
-    background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px 28px;
     display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;
+    flex:0 1 340px;max-width:360px;width:100%;box-sizing:border-box;
   }
   .work-card img{max-width:100%;max-height:56px;object-fit:contain;}
   .work-card .wname{font-size:13px;font-weight:700;color:var(--ink);}
   .work-card .wservice{font-size:12px;color:var(--grey);}
+  .work-card.work-link{text-decoration:none;transition:border-color .2s,transform .2s;}
+  .work-card.work-link:hover{border-color:var(--green);transform:translateY(-2px);}
+  .work-card .wmark{white-space:nowrap;font-size:17px;letter-spacing:0.14em;font-weight:700;color:var(--brand-dark, var(--ink));margin-bottom:10px;display:flex;align-items:center;justify-content:center;}
+  .work-card .wvisit{font-size:12px;font-weight:700;color:var(--green);}
 
   /* SERVICES */
   .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
@@ -377,6 +382,48 @@
   </div>
 </section>
 
+<!-- HIDDEN FOR LAUNCH (26 Oct 2026): the "Client work" section is empty
+     (portal showcase API returns no projects). Remove style="display:none"
+     once there is real client work to show. Note: the showcase JS below will
+     still fill the grids, but the whole section stays hidden until this is removed. -->
+<section id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="tag" data-i18n="work.tag">Client work</div>
+      <h2 data-i18n="work.h2">Businesses we're building for.</h2>
+    </div>
+
+    <!-- SUGGESTION: keep this Trustpilot widget hidden until the profile has real
+         reviews; an empty star widget hurts more than it helps. (It is currently
+         hidden anyway because the whole #work section is display:none.) -->
+    <!-- Trustpilot TrustBox widget - Mini review count/star rating.
+         Business unit id belongs to the Bluuth Trustpilot profile
+         (bluuth.com). Sits between "In progress" and "Delivered" so
+         it's visible regardless of whether client work is featured yet. -->
+    <!-- HIDDEN (29 Oct 2026) until real reviews exist; restore by un-commenting:
+    <div class="trustpilot-widget" data-locale="en-US" data-template-id="5419b6a8b0d04a076446a9ad" data-businessunit-id="6a644755fb7d067dbf18400f" data-style-height="24px" data-style-width="100%" style="margin-bottom:40px;">
+      <a href="https://www.trustpilot.com/review/bluuth.com" target="_blank" rel="noopener">Trustpilot</a>
+    </div>
+    -->
+
+    <div id="workCurrentBlock" style="margin-bottom:40px;">
+      <h3 class="work-subhead" data-i18n="work.current">Current projects</h3>
+      <div class="work-grid" id="workCurrentGrid">
+        <a class="work-card work-link" href="https://estosingularis.com" target="_blank" rel="noopener noreferrer">
+          <img class="wlogo" src="img/esto-singularis-logo.svg" alt="Esto Singularis" width="56" height="56" loading="lazy" style="display:block;width:56px;height:56px;border-radius:12px;margin:0 auto 14px;box-shadow:0 2px 8px rgba(0,0,0,.15)">
+          <div class="wmark">ESTO SINGULARIS</div>
+          <div class="wservice" data-i18n="work.esto.s">Clothing brand website &amp; online shop</div>
+          <div class="wvisit" data-i18n="work.esto.v">Visit estosingularis.com →</div>
+        </a>
+      </div>
+    </div>
+    <div id="workFinishedBlock" style="display:none;">
+      <h3 class="work-subhead" data-i18n="work.finished">Delivered</h3>
+      <div class="work-grid" id="workFinishedGrid"></div>
+    </div>
+  </div>
+</section>
+
 <section class="promise-strip">
   <div class="wrap">
     <div class="promise-grid">
@@ -424,41 +471,6 @@
         <li data-i18n="about.li4">Everything we build is your property — we only handle the maintenance</li>
         <li data-i18n="about.li5">Free 1-hour discovery call before you commit to anything</li>
       </ul>
-    </div>
-  </div>
-</section>
-
-<!-- HIDDEN FOR LAUNCH (26 Oct 2026): the "Client work" section is empty
-     (portal showcase API returns no projects). Remove style="display:none"
-     once there is real client work to show. Note: the showcase JS below will
-     still fill the grids, but the whole section stays hidden until this is removed. -->
-<section id="work" style="display:none;">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="tag" data-i18n="work.tag">Client work</div>
-      <h2 data-i18n="work.h2">Businesses we're building for.</h2>
-    </div>
-
-    <!-- SUGGESTION: keep this Trustpilot widget hidden until the profile has real
-         reviews; an empty star widget hurts more than it helps. (It is currently
-         hidden anyway because the whole #work section is display:none.) -->
-    <!-- Trustpilot TrustBox widget - Mini review count/star rating.
-         Business unit id belongs to the Bluuth Trustpilot profile
-         (bluuth.com). Sits between "In progress" and "Delivered" so
-         it's visible regardless of whether client work is featured yet. -->
-    <!-- HIDDEN (29 Oct 2026) until real reviews exist; restore by un-commenting:
-    <div class="trustpilot-widget" data-locale="en-US" data-template-id="5419b6a8b0d04a076446a9ad" data-businessunit-id="6a644755fb7d067dbf18400f" data-style-height="24px" data-style-width="100%" style="margin-bottom:40px;">
-      <a href="https://www.trustpilot.com/review/bluuth.com" target="_blank" rel="noopener">Trustpilot</a>
-    </div>
-    -->
-
-    <div id="workCurrentBlock" style="display:none;margin-bottom:40px;">
-      <h3 class="work-subhead" data-i18n="work.current">In progress</h3>
-      <div class="work-grid" id="workCurrentGrid"></div>
-    </div>
-    <div id="workFinishedBlock" style="display:none;">
-      <h3 class="work-subhead" data-i18n="work.finished">Delivered</h3>
-      <div class="work-grid" id="workFinishedGrid"></div>
     </div>
   </div>
 </section>
@@ -670,7 +682,7 @@ const translations = {
     "about.li3":"Built scheduling & reporting tools used in real day-to-day operations",
     "about.li4":"Everything we build is your property — we only handle the maintenance",
     "about.li5":"Free 1-hour discovery call before you commit to anything",
-    "work.tag":"Client work","work.h2":"Businesses we're building for.","work.current":"In progress","work.finished":"Delivered",
+    "work.tag":"Client work","work.h2":"Businesses we're building for.","work.current":"Current projects","work.esto.v":"Visit estosingularis.com →","work.finished":"Delivered","work.esto.s":"Clothing brand website & online shop","work.visit":"Visit site →",
     "services.tag":"What we build","services.h2":"One job. One flat price.",
     "services.p":"Most services below are a single build at one fixed price, agreed up front. Website hosting is billed monthly. No bundling required. All prices incl. VAT.",
     "services.notlisted":"Don't see what you need? Chances are I can still build it —",
@@ -742,7 +754,7 @@ const translations = {
     "about.li3":"Bouwde planning- en rapportagetools die in de echte dagelijkse praktijk worden gebruikt",
     "about.li4":"Alles wat we bouwen is jouw eigendom — wij onderhouden het alleen",
     "about.li5":"Gratis kennismakingsgesprek van 1 uur, geheel vrijblijvend",
-    "work.tag":"Klantwerk","work.h2":"Bedrijven waar we voor bouwen.","work.current":"In uitvoering","work.finished":"Opgeleverd",
+    "work.tag":"Klantwerk","work.h2":"Bedrijven waar we voor bouwen.","work.current":"Huidige projecten","work.esto.v":"Bekijk estosingularis.com →","work.finished":"Opgeleverd","work.esto.s":"Website & webshop voor een kledingmerk","work.visit":"Bekijk site →",
     "services.tag":"Wat we bouwen","services.h2":"Eén klus. Eén vaste prijs.",
     "services.p":"De meeste diensten hieronder zijn een losse bouwopdracht tegen één vaste prijs, vooraf afgesproken. Website hosting wordt maandelijks gefactureerd. Geen bundel verplicht. Alle prijzen incl. btw.",
     "services.notlisted":"Staat jouw wens er niet bij? Kans is groot dat ik het toch kan bouwen —",
@@ -814,7 +826,7 @@ const translations = {
     "about.li3":"Har byggt schema- och rapportverktyg som används i verklig daglig drift",
     "about.li4":"Allt vi bygger är din egendom — vi sköter bara underhållet",
     "about.li5":"Kostnadsfritt 1-timmes samtal innan du bestämmer dig för något",
-    "work.tag":"Kundarbete","work.h2":"Företag vi bygger åt.","work.current":"Pågående","work.finished":"Levererat",
+    "work.tag":"Kundarbete","work.h2":"Företag vi bygger åt.","work.current":"Pågående projekt","work.esto.v":"Besök estosingularis.com →","work.finished":"Levererat","work.esto.s":"Webbplats & webbutik för ett klädmärke","work.visit":"Besök sidan →",
     "services.tag":"Vad vi bygger","services.h2":"Ett jobb. Ett fast pris.",
     "services.p":"De flesta tjänster nedan är ett enskilt bygge till ett fast pris, avtalat i förväg. Webbhotell faktureras månadsvis. Ingen paketering krävs. Alla priser inkl. moms.",
     "services.notlisted":"Ser du inte det du behöver? Chansen är stor att jag ändå kan bygga det —",
@@ -886,7 +898,7 @@ const translations = {
     "about.li3":"Planungs- und Reporting-Tools gebaut, die im echten Tagesgeschäft im Einsatz sind",
     "about.li4":"Alles, was wir bauen, gehört dir — wir übernehmen nur die Wartung",
     "about.li5":"Kostenloses 1-Stunden-Erstgespräch, bevor du dich festlegst",
-    "work.tag":"Kundenprojekte","work.h2":"Unternehmen, für die wir bauen.","work.current":"In Arbeit","work.finished":"Abgeschlossen",
+    "work.tag":"Kundenprojekte","work.h2":"Unternehmen, für die wir bauen.","work.current":"Aktuelle Projekte","work.esto.v":"estosingularis.com besuchen →","work.finished":"Abgeschlossen","work.esto.s":"Website & Onlineshop für eine Modemarke","work.visit":"Website ansehen →",
     "services.tag":"Was wir bauen","services.h2":"Ein Job. Ein Festpreis.",
     "services.p":"Die meisten Leistungen unten sind ein einzelnes Projekt zum Festpreis, vorab vereinbart. Website-Hosting wird monatlich abgerechnet. Kein Bundle nötig. Alle Preise inkl. MwSt.",
     "services.notlisted":"Nicht dabei, was du brauchst? Wahrscheinlich kann ich es trotzdem bauen —",
@@ -1063,7 +1075,7 @@ fetch(PORTAL_BASE_URL + '/api/public/showcase')
 
     if (hasCurrent) {
       document.getElementById('workCurrentBlock').style.display = '';
-      document.getElementById('workCurrentGrid').innerHTML = data.current.map(workCardHtml).join('');
+      document.getElementById('workCurrentGrid').insertAdjacentHTML('beforeend', data.current.map(workCardHtml).join(''));
     }
     if (hasFinished) {
       document.getElementById('workFinishedBlock').style.display = '';
