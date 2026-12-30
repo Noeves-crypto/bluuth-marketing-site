@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Examples — Website concepts &amp; work | Bluuth</title>
-<meta name="description" content="Examples of Bluuth website work: the Esto Singularis webshop, plus before-and-after homepage concepts for a café and a campsite. Blunt. Honest. Done.">
+<meta name="description" content="Examples of Bluuth website work: the Esto Singularis clothing brand storefront, plus before-and-after homepage concepts for a café and a campsite. Blunt. Honest. Done.">
 <link rel="canonical" href="https://bluuth.com/examples/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bluuth">
@@ -300,6 +300,16 @@
     }
     .nav-cta{flex:1 1 100%;text-align:center;}
   }
+
+  .ex-intro{max-width:760px;margin-bottom:28px;}
+  .ex-intro p{font-size:16px;color:var(--ink);margin-bottom:14px;}
+  .in-label{font-size:12.5px;font-weight:800;letter-spacing:0.6px;text-transform:uppercase;color:var(--green);margin:6px 0 4px;}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;}
+  .duo .shot img{aspect-ratio:16/10;object-fit:cover;object-position:top;}
+  .shot figcaption{margin-top:8px;font-size:13px;font-weight:700;color:var(--grey);text-align:center;}
+  @media(max-width:720px){
+    .duo{grid-template-columns:1fr;gap:22px;}
+  }
 </style>
 <style>
   .about-hero{background:linear-gradient(180deg,var(--green-mint) 0%,var(--paper) 100%);padding:70px 0 60px;border-bottom:1px solid var(--line);}
@@ -421,17 +431,31 @@
       <div>
         <span class="badge real" data-i18n="x.real">Real work</span>
         <h2 data-i18n="x.e1t">Esto Singularis</h2>
-        <div class="ex-sub" data-i18n="x.e1s">Streetwear webshop · estosingularis.com</div>
+        <div class="ex-sub" data-i18n="x.e1s">Clothing brand storefront · estosingularis.com</div>
       </div>
     </div>
-    <div class="ex-body">
-      <div class="ex-text">
-        <p data-i18n="x.e1d">A webshop for limited-run streetwear, built as a clear path from the first photo to the checkout.</p>
-        <ul class="ex-list"><li data-i18n="x.e1l1">A bold first screen with one clear button: Shop Drop 01</li><li data-i18n="x.e1l2">Every design shows its price and how many are left</li><li data-i18n="x.e1l3">Works on mobile, with shop, custom design and FAQ one tap away</li></ul>
-        <div class="credit" data-i18n="x.e1c">Exclusive design by Joy, our in-house design artist</div><br>
-        <a class="ex-link" href="https://estosingularis.com" target="_blank" rel="noopener" data-i18n="x.e1v">Visit estosingularis.com →</a>
-      </div>
-      <div class="pair"><figure class="shot desk"><a href="/examples/img/esto-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/esto-desktop.webp" width="1100" height="1530" loading="lazy" decoding="async" alt="Esto Singularis webshop on a desktop screen" data-i18n-alt="alt.e1d"></a></figure><figure class="shot mob"><a href="/examples/img/esto-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/esto-mobile.webp" width="390" height="1700" loading="lazy" decoding="async" alt="Esto Singularis webshop on a mobile phone" data-i18n-alt="alt.e1m"></a></figure></div>
+    <div class="ex-intro">
+      <p data-i18n="x.e1d">A clothing brand website and online shop for limited-run streetwear, with a clear path from the first photo to the shopping bag.</p>
+      <div class="in-label" data-i18n="x.inin">What's in it</div>
+      <ul class="ex-list">
+        <li data-i18n="x.e1l1">A brand homepage with one clear button into the shop: Shop Drop 01</li>
+        <li data-i18n="x.e1l2">The collection, with each design showing its price, size choice and how many are left</li>
+        <li data-i18n="x.e1l3">A shopping bag, so a visitor can pick a size and add a piece</li>
+        <li data-i18n="x.e1l4">Custom design: upload your own artwork, or ask for an exclusive design</li>
+        <li data-i18n="x.e1l5">Easy to use on a phone</li>
+      </ul>
+      <div class="credit" data-i18n="x.e1c">Exclusive design by Joy, our in-house design artist</div><br>
+      <a class="ex-link" href="https://estosingularis.com" target="_blank" rel="noopener" data-i18n="x.e1v">Visit estosingularis.com →</a>
+    </div>
+    <div class="duo">
+      <figure class="shot">
+        <a href="/examples/img/esto-home-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/esto-home-desktop.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Esto Singularis homepage on a desktop screen" data-i18n-alt="alt.e1h"></a>
+        <figcaption data-i18n="x.home">Homepage</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="/examples/img/esto-shop-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/esto-shop-desktop.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Esto Singularis shop with the Drop 01 collection" data-i18n-alt="alt.e1shop"></a>
+        <figcaption data-i18n="x.shop">Shop</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -530,11 +554,16 @@ const translations = {
   "x.real": "Real work",
   "x.concept": "Concept design",
   "x.e1t": "Esto Singularis",
-  "x.e1s": "Streetwear webshop · estosingularis.com",
-  "x.e1d": "A webshop for limited-run streetwear, built as a clear path from the first photo to the checkout.",
-  "x.e1l1": "A bold first screen with one clear button: Shop Drop 01",
-  "x.e1l2": "Every design shows its price and how many are left",
-  "x.e1l3": "Works on mobile, with shop, custom design and FAQ one tap away",
+  "x.e1s": "Clothing brand storefront · estosingularis.com",
+  "x.e1d": "A clothing brand website and online shop for limited-run streetwear, with a clear path from the first photo to the shopping bag.",
+  "x.inin": "What's in it",
+  "x.e1l1": "A brand homepage with one clear button into the shop: Shop Drop 01",
+  "x.e1l2": "The collection, with each design showing its price, size choice and how many are left",
+  "x.e1l3": "A shopping bag, so a visitor can pick a size and add a piece",
+  "x.e1l4": "Custom design: upload your own artwork, or ask for an exclusive design",
+  "x.e1l5": "Easy to use on a phone",
+  "x.home": "Homepage",
+  "x.shop": "Shop",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "Visit estosingularis.com →",
   "x.e2t": "Kurbitscaféet",
@@ -552,8 +581,8 @@ const translations = {
   "x.note": "The café and campsite are invented for this page. They are concept designs, not client work.",
   "x.ctah": "Want to see a sketch of your own homepage?",
   "x.ctap": "Book a free 1-hour call, or just reply to my email. I'll show you what I'd change, honestly.",
-  "alt.e1d": "Esto Singularis webshop on a desktop screen",
-  "alt.e1m": "Esto Singularis webshop on a mobile phone",
+  "alt.e1h": "Esto Singularis homepage on a desktop screen",
+  "alt.e1shop": "Esto Singularis shop with the Drop 01 collection",
   "alt.cbd": "Old café homepage on desktop, before",
   "alt.cbm": "Old café homepage on mobile, before",
   "alt.cad": "New café homepage concept on desktop",
@@ -582,11 +611,16 @@ const translations = {
   "x.real": "Riktigt uppdrag",
   "x.concept": "Konceptskiss",
   "x.e1t": "Esto Singularis",
-  "x.e1s": "Webbshop för streetwear · estosingularis.com",
-  "x.e1d": "En webbshop för streetwear i begränsad upplaga, byggd som en tydlig väg från första bilden till kassan.",
-  "x.e1l1": "En tydlig första skärm med en enda knapp: Shop Drop 01",
-  "x.e1l2": "Varje design visar pris och hur många som finns kvar",
-  "x.e1l3": "Fungerar i mobilen, med shop, egen design och FAQ ett tryck bort",
+  "x.e1s": "Webbplats och webbutik för ett klädmärke · estosingularis.com",
+  "x.e1d": "En webbplats och webbutik för streetwear i begränsad upplaga, med en tydlig väg från första bilden till varukorgen.",
+  "x.inin": "Vad som ingår",
+  "x.e1l1": "En startsida för varumärket med en tydlig knapp in till shopen: Shop Drop 01",
+  "x.e1l2": "Kollektionen, där varje design visar pris, storleksval och hur många som finns kvar",
+  "x.e1l3": "En varukorg, så besökaren kan välja storlek och lägga till ett plagg",
+  "x.e1l4": "Egen design: ladda upp eget motiv, eller be om en exklusiv design",
+  "x.e1l5": "Enkel att använda i mobilen",
+  "x.home": "Startsida",
+  "x.shop": "Shop",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "Besök estosingularis.com →",
   "x.e2t": "Kurbitscaféet",
@@ -604,8 +638,8 @@ const translations = {
   "x.note": "Kaféet och campingen är påhittade för den här sidan. Det är konceptskisser, inte kunduppdrag.",
   "x.ctah": "Vill du se en skiss på din egen startsida?",
   "x.ctap": "Boka ett gratis samtal på en timme, eller svara bara på mitt mejl. Jag säger rakt ut vad jag skulle ändra.",
-  "alt.e1d": "Esto Singularis webbshop på en datorskärm",
-  "alt.e1m": "Esto Singularis webbshop i en mobil",
+  "alt.e1h": "Esto Singularis startsida på en datorskärm",
+  "alt.e1shop": "Esto Singularis shop med kollektionen Drop 01",
   "alt.cbd": "Gammal kaféstartsida på dator, före",
   "alt.cbm": "Gammal kaféstartsida i mobil, före",
   "alt.cad": "Ny konceptskiss för kaféets startsida på dator",
@@ -634,11 +668,16 @@ const translations = {
   "x.real": "Echt werk",
   "x.concept": "Conceptontwerp",
   "x.e1t": "Esto Singularis",
-  "x.e1s": "Webshop voor streetwear · estosingularis.com",
-  "x.e1d": "Een webshop voor streetwear in beperkte oplage, gebouwd als een duidelijke route van de eerste foto naar het afrekenen.",
-  "x.e1l1": "Een sterk eerste scherm met één duidelijke knop: Shop Drop 01",
-  "x.e1l2": "Elk ontwerp toont de prijs en hoeveel er nog over zijn",
-  "x.e1l3": "Werkt op mobiel, met shop, eigen ontwerp en FAQ op één tik afstand",
+  "x.e1s": "Website en webshop voor een kledingmerk · estosingularis.com",
+  "x.e1d": "Een website en webshop voor streetwear in beperkte oplage, met een duidelijke route van de eerste foto naar de winkelwagen.",
+  "x.inin": "Wat erin zit",
+  "x.e1l1": "Een merkstartpagina met één duidelijke knop naar de shop: Shop Drop 01",
+  "x.e1l2": "De collectie, waarbij elk ontwerp de prijs, de maatkeuze en het resterende aantal toont",
+  "x.e1l3": "Een winkelwagen, zodat een bezoeker een maat kan kiezen en een stuk kan toevoegen",
+  "x.e1l4": "Eigen ontwerp: upload eigen artwork, of vraag om een exclusief ontwerp",
+  "x.e1l5": "Makkelijk te gebruiken op een telefoon",
+  "x.home": "Startpagina",
+  "x.shop": "Shop",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "Bekijk estosingularis.com →",
   "x.e2t": "Kurbitscaféet",
@@ -656,8 +695,8 @@ const translations = {
   "x.note": "Het café en de camping zijn voor deze pagina verzonnen. Het zijn conceptontwerpen, geen klantwerk.",
   "x.ctah": "Wil je een schets van je eigen startpagina zien?",
   "x.ctap": "Boek een gratis gesprek van een uur, of antwoord gewoon op mijn mail. Ik laat je eerlijk zien wat ik zou veranderen.",
-  "alt.e1d": "Webshop van Esto Singularis op een desktopscherm",
-  "alt.e1m": "Webshop van Esto Singularis op een mobiele telefoon",
+  "alt.e1h": "Startpagina van Esto Singularis op een desktopscherm",
+  "alt.e1shop": "Shop van Esto Singularis met de collectie Drop 01",
   "alt.cbd": "Oude startpagina van het café op desktop, voor",
   "alt.cbm": "Oude startpagina van het café op mobiel, voor",
   "alt.cad": "Nieuw concept voor de startpagina van het café op desktop",
@@ -686,11 +725,16 @@ const translations = {
   "x.real": "Echte Arbeit",
   "x.concept": "Konzeptentwurf",
   "x.e1t": "Esto Singularis",
-  "x.e1s": "Streetwear-Webshop · estosingularis.com",
-  "x.e1d": "Ein Webshop für Streetwear in limitierter Auflage, gebaut als klarer Weg vom ersten Foto bis zur Kasse.",
-  "x.e1l1": "Ein starker erster Bildschirm mit einem klaren Button: Shop Drop 01",
-  "x.e1l2": "Jedes Design zeigt Preis und Restbestand",
-  "x.e1l3": "Funktioniert auf dem Handy, mit Shop, eigenem Design und FAQ nur einen Tipp entfernt",
+  "x.e1s": "Website & Onlineshop für eine Modemarke · estosingularis.com",
+  "x.e1d": "Eine Website und ein Onlineshop für Streetwear in limitierter Auflage, mit einem klaren Weg vom ersten Foto bis zum Warenkorb.",
+  "x.inin": "Was enthalten ist",
+  "x.e1l1": "Eine Marken-Startseite mit einem klaren Button in den Shop: Shop Drop 01",
+  "x.e1l2": "Die Kollektion: jedes Design zeigt Preis, Größenwahl und Restbestand",
+  "x.e1l3": "Ein Warenkorb, damit Besucher eine Größe wählen und ein Teil hinzufügen können",
+  "x.e1l4": "Eigenes Design: eigenes Motiv hochladen oder ein exklusives Design anfragen",
+  "x.e1l5": "Einfach auf dem Handy zu bedienen",
+  "x.home": "Startseite",
+  "x.shop": "Shop",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "estosingularis.com ansehen →",
   "x.e2t": "Kurbitscaféet",
@@ -708,8 +752,8 @@ const translations = {
   "x.note": "Das Café und der Campingplatz wurden für diese Seite erfunden. Es sind Konzeptentwürfe, keine Kundenarbeiten.",
   "x.ctah": "Möchtest du eine Skizze deiner eigenen Startseite sehen?",
   "x.ctap": "Buche ein kostenloses einstündiges Gespräch oder antworte einfach auf meine E-Mail. Ich zeige dir ehrlich, was ich ändern würde.",
-  "alt.e1d": "Esto Singularis Webshop auf einem Desktop-Bildschirm",
-  "alt.e1m": "Esto Singularis Webshop auf einem Smartphone",
+  "alt.e1h": "Esto Singularis Startseite auf einem Desktop-Bildschirm",
+  "alt.e1shop": "Esto Singularis Shop mit der Kollektion Drop 01",
   "alt.cbd": "Alte Café-Startseite am Desktop, vorher",
   "alt.cbm": "Alte Café-Startseite am Handy, vorher",
   "alt.cad": "Neuer Konzeptentwurf der Café-Startseite am Desktop",
