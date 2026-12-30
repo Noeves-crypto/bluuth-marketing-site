@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Examples — Website concepts &amp; work | Bluuth</title>
-<meta name="description" content="Examples of Bluuth website work: the Esto Singularis clothing brand storefront, plus before-and-after homepage concepts for a café and a campsite. Blunt. Honest. Done.">
+<title>Examples — Website work | Bluuth</title>
+<meta name="description" content="See what Bluuth builds: the Esto Singularis clothing brand website and online shop, and what's in it. Blunt. Honest. Done.">
 <link rel="canonical" href="https://bluuth.com/examples/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bluuth">
-<meta property="og:title" content="Examples — Website concepts &amp; work | Bluuth">
-<meta property="og:description" content="See what your homepage could look like: real work and before-and-after homepage concepts.">
+<meta property="og:title" content="Examples — Website work | Bluuth">
+<meta property="og:description" content="See what Bluuth builds: the Esto Singularis clothing brand website and online shop, and what's in it. Blunt. Honest. Done.">
 <meta property="og:url" content="https://bluuth.com/examples/">
 <meta property="og:image" content="https://bluuth.com/icons/icon-512.png">
 <meta name="twitter:card" content="summary">
@@ -301,7 +301,7 @@
     .nav-cta{flex:1 1 100%;text-align:center;}
   }
 
-  .ex-intro{max-width:760px;margin-bottom:28px;}
+  .ex-intro{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:36px;}
   .ex-intro p{font-size:16px;color:var(--ink);margin-bottom:14px;}
   .in-label{font-size:12.5px;font-weight:800;letter-spacing:0.6px;text-transform:uppercase;color:var(--green);margin:6px 0 4px;}
   .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;}
@@ -309,6 +309,7 @@
   .shot figcaption{margin-top:8px;font-size:13px;font-weight:700;color:var(--grey);text-align:center;}
   @media(max-width:720px){
     .duo{grid-template-columns:1fr;gap:22px;}
+    .ex-intro{grid-template-columns:1fr;gap:26px;margin-bottom:30px;}
   }
 </style>
 <style>
@@ -338,56 +339,43 @@
   }
 </style>
 <style>
-  .ex-hero{background:linear-gradient(180deg,var(--green-mint) 0%,var(--paper) 100%);padding:70px 0 60px;border-bottom:1px solid var(--line);text-align:center;}
+  .ex-hero{background:linear-gradient(180deg,var(--green-mint) 0%,var(--paper) 100%);padding:60px 0 52px;border-bottom:1px solid var(--line);text-align:center;}
   .ex-hero .tag{color:var(--green);font-weight:800;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;}
-  .ex-hero h1{font-size:46px;line-height:1.1;margin:12px auto 18px;max-width:820px;}
+  .ex-hero h1{text-wrap:balance;font-size:46px;line-height:1.1;margin:12px auto 18px;max-width:820px;}
   .ex-hero .lead{font-size:19px;color:var(--grey);max-width:660px;margin:0 auto;}
   .example{padding:70px 0;border-bottom:1px solid var(--line);}
-  .example.alt{background:var(--green-mint);}
-  .ex-head{display:flex;gap:20px;align-items:flex-start;margin-bottom:28px;}
-  .ex-num{flex:0 0 auto;width:46px;height:46px;border-radius:12px;background:var(--green-deep);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px;}
   .badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:0.5px;text-transform:uppercase;border-radius:999px;padding:4px 12px;margin-bottom:8px;}
   .badge.real{background:var(--green-deep);color:#fff;}
-  .badge.concept{background:#fff;color:var(--green-deep);border:1.5px dashed var(--green);}
-  .example.alt .badge.concept{background:var(--paper);}
-  .ex-head h2{font-size:32px;font-weight:800;letter-spacing:-0.8px;color:var(--green-deep);line-height:1.15;}
   .ex-sub{color:var(--grey);font-size:15px;font-weight:600;margin-top:4px;}
-  .ex-body{display:grid;grid-template-columns:1fr 1.6fr;gap:36px;align-items:start;}
-  .ex-text p{font-size:16px;color:var(--ink);margin-bottom:14px;}
   .ex-list{list-style:none;}
   .ex-list li{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:600;}
   .ex-list li:last-child{border-bottom:none;}
   .ex-list li::before{content:"✓";color:var(--green-bright);font-weight:900;}
   .credit{margin-top:16px;display:inline-block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--green-deep);}
   .ex-link{display:inline-block;margin-top:14px;color:var(--green-deep);font-weight:700;text-decoration:underline;}
-  .pair{display:grid;grid-template-columns:1fr 150px;gap:14px;align-items:start;}
   .shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 10px 24px rgba(11,61,46,0.10);}
-  .shot.desk img{aspect-ratio:4/3;object-fit:cover;object-position:top;}
-  .shot.mob img{aspect-ratio:9/17;object-fit:cover;object-position:top;border-radius:16px;}
-  .ba{display:grid;grid-template-columns:1fr 36px 1fr;gap:10px;align-items:start;}
-  /* "Before" shots are short, wide captures: show them whole instead of cropping the sides. */
-  .shot.before-shot img{aspect-ratio:auto;object-fit:contain;}
-  .ba .pair{grid-template-columns:1fr 92px;gap:10px;}
-  .ba-head{font-size:12.5px;font-weight:800;letter-spacing:0.6px;text-transform:uppercase;color:var(--grey);margin-bottom:10px;}
-  .ba-head.after{color:var(--green);}
-  .ba-arrow{align-self:center;text-align:center;font-size:28px;font-weight:800;color:var(--green-bright);padding-top:20px;}
-  .concept-link{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;color:var(--green-deep);text-decoration:underline;}
-  .ex-note{text-align:center;color:var(--grey);font-size:14px;padding:26px 0 0;}
   .ex-cta{background:var(--green-deep);color:#fff;text-align:center;padding:70px 0;}
   .ex-cta h2{font-size:32px;font-weight:800;margin-bottom:12px;}
   .ex-cta p{opacity:0.85;margin-bottom:26px;font-size:17px;}
-  @media(max-width:900px){
-    .ex-body{grid-template-columns:1fr;gap:26px;}
-  }
+  .ex-more{text-align:center;padding:32px 0;background:var(--green-mint);}
+  .ex-more p{font-size:17px;font-weight:700;color:var(--green-deep);}
+  .ex-summary{display:flex;flex-direction:column;align-items:flex-start;}
+  .ex-summary h2{font-size:38px;font-weight:800;letter-spacing:-0.8px;color:var(--green-deep);line-height:1.15;}
+  .ex-summary .ex-sub{margin-bottom:24px;}
+  .ex-summary p{font-size:17px;color:var(--ink);margin-bottom:24px;}
+  .ex-summary .credit{margin-top:0;}
+  .ex-features{background:var(--green-mint);border:1px solid var(--line);border-radius:16px;padding:24px 28px;}
+  .ex-features .in-label{margin:0 0 8px;}
   @media(max-width:820px){
+    .ex-hero{padding:44px 0 38px;}
     .ex-hero h1{font-size:32px;}
-    .ex-head h2{font-size:26px;}
-  }
-  @media(max-width:640px){
-    .ba{grid-template-columns:1fr;gap:6px;}
-    .ba-arrow{transform:rotate(90deg);padding:4px 0;}
-    .ba .pair{grid-template-columns:1fr 100px;}
-    .pair{grid-template-columns:1fr 110px;}
+    .ex-hero .lead{font-size:17px;}
+    .example{padding:42px 0;}
+    .ex-summary h2{font-size:30px;}
+    .ex-summary .ex-sub{margin-bottom:18px;}
+    .ex-features{padding:20px;}
+    .ex-cta{padding:52px 0;}
+    .ex-cta h2{font-size:28px;}
   }
 </style>
 </head>
@@ -419,24 +407,24 @@
 <section class="ex-hero" id="examples">
   <div class="wrap">
     <div class="tag" data-i18n="x.tag">Examples</div>
-    <h1 data-i18n="x.h1">See what your homepage could look like.</h1>
-    <p class="lead" data-i18n="x.lead">One real website we built, plus two concept designs for made-up businesses in Dalarna. Before and after, with what changed.</p>
+    <h1 data-i18n="x.h1">See the work for yourself.</h1>
+    <p class="lead" data-i18n="x.lead">Take a look at a real website we built, and see what's inside.</p>
   </div>
 </section>
 
 <section class="example" id="esto">
   <div class="wrap">
-    <div class="ex-head">
-      <div class="ex-num">1</div>
-      <div>
+    <div class="ex-intro">
+      <div class="ex-summary">
         <span class="badge real" data-i18n="x.real">Real work</span>
         <h2 data-i18n="x.e1t">Esto Singularis</h2>
         <div class="ex-sub" data-i18n="x.e1s">Clothing brand storefront · estosingularis.com</div>
+        <p data-i18n="x.e1d">A clothing brand website and online shop for limited-run streetwear, with a clear path from the first photo to the shopping bag.</p>
+        <div class="credit" data-i18n="x.e1c">Exclusive design by Joy, our in-house design artist</div>
+        <a class="ex-link" href="https://estosingularis.com" target="_blank" rel="noopener" data-i18n="x.e1v">Visit estosingularis.com →</a>
       </div>
-    </div>
-    <div class="ex-intro">
-      <p data-i18n="x.e1d">A clothing brand website and online shop for limited-run streetwear, with a clear path from the first photo to the shopping bag.</p>
-      <div class="in-label" data-i18n="x.inin">What's in it</div>
+      <div class="ex-features">
+        <div class="in-label" data-i18n="x.inin">What's in it</div>
       <ul class="ex-list">
         <li data-i18n="x.e1l1">A brand homepage with one clear button into the shop: Shop Drop 01</li>
         <li data-i18n="x.e1l2">The collection, with each design showing its price, size choice and how many are left</li>
@@ -444,72 +432,24 @@
         <li data-i18n="x.e1l4">Custom design: upload your own artwork, or ask for an exclusive design</li>
         <li data-i18n="x.e1l5">Easy to use on a phone</li>
       </ul>
-      <div class="credit" data-i18n="x.e1c">Exclusive design by Joy, our in-house design artist</div><br>
-      <a class="ex-link" href="https://estosingularis.com" target="_blank" rel="noopener" data-i18n="x.e1v">Visit estosingularis.com →</a>
+      </div>
     </div>
     <div class="duo">
       <figure class="shot">
-        <a href="/examples/img/esto-home-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/esto-home-desktop.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Esto Singularis homepage on a desktop screen" data-i18n-alt="alt.e1h"></a>
+        <a href="/examples/img/esto-home-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/esto-home-desktop.webp" width="1600" height="1000" loading="eager" decoding="async" alt="Esto Singularis homepage on a desktop screen" data-i18n-alt="alt.e1h"></a>
         <figcaption data-i18n="x.home">Homepage</figcaption>
       </figure>
       <figure class="shot">
-        <a href="/examples/img/esto-shop-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/esto-shop-desktop.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Esto Singularis shop with the Drop 01 collection" data-i18n-alt="alt.e1shop"></a>
+        <a href="/examples/img/esto-shop-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/esto-shop-desktop.webp" width="1600" height="1000" loading="eager" decoding="async" alt="Esto Singularis shop with the Drop 01 collection" data-i18n-alt="alt.e1shop"></a>
         <figcaption data-i18n="x.shop">Shop</figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<section class="example alt" id="cafe">
+<section class="ex-more">
   <div class="wrap">
-    <div class="ex-head">
-      <div class="ex-num">2</div>
-      <div>
-        <span class="badge concept" data-i18n="x.concept">Concept design</span>
-        <h2 data-i18n="x.e2t">Kurbitscaféet</h2>
-        <div class="ex-sub" data-i18n="x.e2s">Café & bakery in Dalarna · made-up business</div>
-      </div>
-    </div>
-    <ul class="ex-list"><li data-i18n="x.e2l1">Opening hours right at the top, instead of “see Facebook”</li><li data-i18n="x.e2l2">The menu with prices, readable without zooming</li><li data-i18n="x.e2l3">A “Ring & beställ” (call & order) button, and a layout that fits a phone</li></ul>
-    <div class="ba">
-      <div class="ba-col">
-        <div class="ba-head" data-i18n="x.before">Before</div>
-        <div class="pair"><figure class="shot before-shot desk"><a href="/examples/img/cafe-before-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/cafe-before-desktop.webp" width="984" height="607" loading="lazy" decoding="async" alt="Old café homepage on desktop, before" data-i18n-alt="alt.cbd"></a></figure><figure class="shot before-shot mob"><a href="/examples/img/cafe-before-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/cafe-before-mobile.webp" width="390" height="607" loading="lazy" decoding="async" alt="Old café homepage on mobile, before" data-i18n-alt="alt.cbm"></a></figure></div>
-      </div>
-      <div class="ba-arrow" aria-hidden="true">→</div>
-      <div class="ba-col after">
-        <div class="ba-head after" data-i18n="x.after">After: concept</div>
-        <div class="pair"><figure class="shot desk"><a href="/examples/img/cafe-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/cafe-desktop.webp" width="1200" height="1389" loading="lazy" decoding="async" alt="New café homepage concept on desktop" data-i18n-alt="alt.cad"></a></figure><figure class="shot mob"><a href="/examples/img/cafe-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/cafe-mobile.webp" width="390" height="2516" loading="lazy" decoding="async" alt="New café homepage concept on mobile" data-i18n-alt="alt.cam"></a></figure></div>
-        <a class="concept-link" href="/examples/cafe/" target="_blank" rel="noopener" data-i18n="x.view">Open the concept →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="example" id="camping">
-  <div class="wrap">
-    <div class="ex-head">
-      <div class="ex-num">3</div>
-      <div>
-        <span class="badge concept" data-i18n="x.concept">Concept design</span>
-        <h2 data-i18n="x.e3t">Lavhedens Camping & Stugor</h2>
-        <div class="ex-sub" data-i18n="x.e3s">Campsite & cabins in Dalarna · made-up business</div>
-      </div>
-    </div>
-    <ul class="ex-list"><li data-i18n="x.e3l1">A clear “Boka nu” (book now) button on every screen</li><li data-i18n="x.e3l2">Season, reception hours and check-in times in one place</li><li data-i18n="x.e3l3">Cabins, pitches and prices side by side, mobile-friendly and fast</li></ul>
-    <div class="ba">
-      <div class="ba-col">
-        <div class="ba-head" data-i18n="x.before">Before</div>
-        <div class="pair"><figure class="shot before-shot desk"><a href="/examples/img/camping-before-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-before-desktop.webp" width="1000" height="536" loading="lazy" decoding="async" alt="Old campsite homepage on desktop, before" data-i18n-alt="alt.kbd"></a></figure><figure class="shot before-shot mob"><a href="/examples/img/camping-before-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-before-mobile.webp" width="390" height="536" loading="lazy" decoding="async" alt="Old campsite homepage on mobile, before" data-i18n-alt="alt.kbm"></a></figure></div>
-      </div>
-      <div class="ba-arrow" aria-hidden="true">→</div>
-      <div class="ba-col after">
-        <div class="ba-head after" data-i18n="x.after">After: concept</div>
-        <div class="pair"><figure class="shot desk"><a href="/examples/img/camping-desktop.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-desktop.webp" width="1200" height="1522" loading="lazy" decoding="async" alt="New campsite homepage concept on desktop" data-i18n-alt="alt.kad"></a></figure><figure class="shot mob"><a href="/examples/img/camping-mobile.webp" target="_blank" rel="noopener"><img src="/examples/img/camping-mobile.webp" width="390" height="3048" loading="lazy" decoding="async" alt="New campsite homepage concept on mobile" data-i18n-alt="alt.kam"></a></figure></div>
-        <a class="concept-link" href="/examples/camping/" target="_blank" rel="noopener" data-i18n="x.view">Open the concept →</a>
-      </div>
-    </div>
-    <p class="ex-note" data-i18n="x.note">The café and campsite are invented for this page. They are concept designs, not client work.</p>
+    <p data-i18n="x.more">More client projects are on the way.</p>
   </div>
 </section>
 
@@ -549,10 +489,9 @@ const translations = {
   "footer.terms": "Terms",
   "cta.book": "Book a free call",
   "x.tag": "Examples",
-  "x.h1": "See what your homepage could look like.",
-  "x.lead": "One real website we built, plus two concept designs for made-up businesses in Dalarna. Before and after, with what changed.",
+  "x.h1": "See the work for yourself.",
+  "x.lead": "Take a look at a real website we built, and see what's inside.",
   "x.real": "Real work",
-  "x.concept": "Concept design",
   "x.e1t": "Esto Singularis",
   "x.e1s": "Clothing brand storefront · estosingularis.com",
   "x.e1d": "A clothing brand website and online shop for limited-run streetwear, with a clear path from the first photo to the shopping bag.",
@@ -566,34 +505,11 @@ const translations = {
   "x.shop": "Shop",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "Visit estosingularis.com →",
-  "x.e2t": "Kurbitscaféet",
-  "x.e2s": "Café & bakery in Dalarna · made-up business",
-  "x.e2l1": "Opening hours right at the top, instead of “see Facebook”",
-  "x.e2l2": "The menu with prices, readable without zooming",
-  "x.e2l3": "A “Ring & beställ” (call & order) button, and a layout that fits a phone",
-  "x.e3t": "Lavhedens Camping & Stugor",
-  "x.e3s": "Campsite & cabins in Dalarna · made-up business",
-  "x.e3l1": "A clear “Boka nu” (book now) button on every screen",
-  "x.e3l2": "Season, reception hours and check-in times in one place",
-  "x.e3l3": "Cabins, pitches and prices side by side, mobile-friendly and fast",
-  "x.before": "Before",
-  "x.after": "After: concept",
-  "x.note": "The café and campsite are invented for this page. They are concept designs, not client work.",
   "x.ctah": "Want to see a sketch of your own homepage?",
   "x.ctap": "Book a free 1-hour call, or just reply to my email. I'll show you what I'd change, honestly.",
   "alt.e1h": "Esto Singularis homepage on a desktop screen",
   "alt.e1shop": "Esto Singularis shop with the Drop 01 collection",
-  "alt.cbd": "Old café homepage on desktop, before",
-  "alt.cbm": "Old café homepage on mobile, before",
-  "alt.cad": "New café homepage concept on desktop",
-  "alt.cam": "New café homepage concept on mobile",
-  "alt.kbd": "Old campsite homepage on desktop, before",
-  "alt.kbm": "Old campsite homepage on mobile, before",
-  "alt.kad": "New campsite homepage concept on desktop",
-  "alt.kam": "New campsite homepage concept on mobile",
-  "x.desk": "Desktop",
-  "x.mob": "Mobile",
-  "x.view": "Open the concept →"
+  "x.more": "More client projects are on the way."
  },
  "sv": {
   "nav.home": "Hem",
@@ -606,10 +522,9 @@ const translations = {
   "footer.terms": "Villkor",
   "cta.book": "Boka ett gratis samtal",
   "x.tag": "Exempel",
-  "x.h1": "Se hur din startsida skulle kunna se ut.",
-  "x.lead": "En riktig webbplats som vi har byggt, plus två konceptskisser för påhittade företag i Dalarna. Före och efter, och vad som blev bättre.",
+  "x.h1": "Se arbetet själv.",
+  "x.lead": "Ta en titt på en riktig webbplats som vi har byggt och se vad den innehåller.",
   "x.real": "Riktigt uppdrag",
-  "x.concept": "Konceptskiss",
   "x.e1t": "Esto Singularis",
   "x.e1s": "Webbplats och webbutik för ett klädmärke · estosingularis.com",
   "x.e1d": "En webbplats och webbutik för streetwear i begränsad upplaga, med en tydlig väg från första bilden till varukorgen.",
@@ -623,34 +538,11 @@ const translations = {
   "x.shop": "Shop",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "Besök estosingularis.com →",
-  "x.e2t": "Kurbitscaféet",
-  "x.e2s": "Kafé och bageri i Dalarna · påhittat företag",
-  "x.e2l1": "Öppettiderna syns direkt högst upp, i stället för ”se Facebook”",
-  "x.e2l2": "Menyn med priser, läsbar utan att zooma",
-  "x.e2l3": "En knapp för att ringa och beställa, och en layout som fungerar i mobilen",
-  "x.e3t": "Lavhedens Camping & Stugor",
-  "x.e3s": "Camping och stugor i Dalarna · påhittat företag",
-  "x.e3l1": "En tydlig ”Boka nu”-knapp på varje skärm",
-  "x.e3l2": "Säsong, receptionens öppettider och incheckning på ett ställe",
-  "x.e3l3": "Stugor, platser och priser sida vid sida, mobilanpassat och snabbt",
-  "x.before": "Före",
-  "x.after": "Efter: konceptskiss",
-  "x.note": "Kaféet och campingen är påhittade för den här sidan. Det är konceptskisser, inte kunduppdrag.",
   "x.ctah": "Vill du se en skiss på din egen startsida?",
   "x.ctap": "Boka ett gratis samtal på en timme, eller svara bara på mitt mejl. Jag säger rakt ut vad jag skulle ändra.",
   "alt.e1h": "Esto Singularis startsida på en datorskärm",
   "alt.e1shop": "Esto Singularis shop med kollektionen Drop 01",
-  "alt.cbd": "Gammal kaféstartsida på dator, före",
-  "alt.cbm": "Gammal kaféstartsida i mobil, före",
-  "alt.cad": "Ny konceptskiss för kaféets startsida på dator",
-  "alt.cam": "Ny konceptskiss för kaféets startsida i mobil",
-  "alt.kbd": "Gammal campingstartsida på dator, före",
-  "alt.kbm": "Gammal campingstartsida i mobil, före",
-  "alt.kad": "Ny konceptskiss för campingens startsida på dator",
-  "alt.kam": "Ny konceptskiss för campingens startsida i mobil",
-  "x.desk": "Dator",
-  "x.mob": "Mobil",
-  "x.view": "Öppna konceptskissen →"
+  "x.more": "Fler kundprojekt är på väg."
  },
  "nl": {
   "nav.home": "Home",
@@ -663,10 +555,9 @@ const translations = {
   "footer.terms": "Voorwaarden",
   "cta.book": "Boek een gratis gesprek",
   "x.tag": "Voorbeelden",
-  "x.h1": "Bekijk hoe je startpagina eruit zou kunnen zien.",
-  "x.lead": "Eén echte website die we hebben gebouwd, plus twee conceptontwerpen voor verzonnen bedrijven in Dalarna. Voor en na, en wat er beter werd.",
+  "x.h1": "Bekijk het werk zelf.",
+  "x.lead": "Bekijk een echte website die we hebben gebouwd en ontdek wat erin zit.",
   "x.real": "Echt werk",
-  "x.concept": "Conceptontwerp",
   "x.e1t": "Esto Singularis",
   "x.e1s": "Website en webshop voor een kledingmerk · estosingularis.com",
   "x.e1d": "Een website en webshop voor streetwear in beperkte oplage, met een duidelijke route van de eerste foto naar de winkelwagen.",
@@ -680,34 +571,11 @@ const translations = {
   "x.shop": "Shop",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "Bekijk estosingularis.com →",
-  "x.e2t": "Kurbitscaféet",
-  "x.e2s": "Café en bakkerij in Dalarna · verzonnen bedrijf",
-  "x.e2l1": "Openingstijden meteen bovenaan, in plaats van “zie Facebook”",
-  "x.e2l2": "De menukaart met prijzen, leesbaar zonder te zoomen",
-  "x.e2l3": "Een knop om te bellen en te bestellen, en een indeling die op een telefoon past",
-  "x.e3t": "Lavhedens Camping & Stugor",
-  "x.e3s": "Camping en huisjes in Dalarna · verzonnen bedrijf",
-  "x.e3l1": "Een duidelijke knop “Boka nu” (boek nu) op elk scherm",
-  "x.e3l2": "Seizoen, openingstijden van de receptie en in- en uitchecken op één plek",
-  "x.e3l3": "Huisjes, plaatsen en prijzen naast elkaar, mobielvriendelijk en snel",
-  "x.before": "Voor",
-  "x.after": "Na: conceptontwerp",
-  "x.note": "Het café en de camping zijn voor deze pagina verzonnen. Het zijn conceptontwerpen, geen klantwerk.",
   "x.ctah": "Wil je een schets van je eigen startpagina zien?",
   "x.ctap": "Boek een gratis gesprek van een uur, of antwoord gewoon op mijn mail. Ik laat je eerlijk zien wat ik zou veranderen.",
   "alt.e1h": "Startpagina van Esto Singularis op een desktopscherm",
   "alt.e1shop": "Shop van Esto Singularis met de collectie Drop 01",
-  "alt.cbd": "Oude startpagina van het café op desktop, voor",
-  "alt.cbm": "Oude startpagina van het café op mobiel, voor",
-  "alt.cad": "Nieuw concept voor de startpagina van het café op desktop",
-  "alt.cam": "Nieuw concept voor de startpagina van het café op mobiel",
-  "alt.kbd": "Oude startpagina van de camping op desktop, voor",
-  "alt.kbm": "Oude startpagina van de camping op mobiel, voor",
-  "alt.kad": "Nieuw concept voor de startpagina van de camping op desktop",
-  "alt.kam": "Nieuw concept voor de startpagina van de camping op mobiel",
-  "x.desk": "Desktop",
-  "x.mob": "Mobiel",
-  "x.view": "Bekijk het concept →"
+  "x.more": "Er volgen binnenkort meer klantprojecten."
  },
  "de": {
   "nav.home": "Start",
@@ -720,10 +588,9 @@ const translations = {
   "footer.terms": "AGB",
   "cta.book": "Kostenloses Gespräch buchen",
   "x.tag": "Beispiele",
-  "x.h1": "So könnte deine Startseite aussehen.",
-  "x.lead": "Eine echte Website, die wir gebaut haben, plus zwei Konzeptentwürfe für erfundene Betriebe in Dalarna. Vorher und nachher, und was besser wurde.",
+  "x.h1": "Unsere Arbeit im Überblick.",
+  "x.lead": "Entdecke eine echte Website, die wir erstellt haben, und erfahre, was sie bietet.",
   "x.real": "Echte Arbeit",
-  "x.concept": "Konzeptentwurf",
   "x.e1t": "Esto Singularis",
   "x.e1s": "Website & Onlineshop für eine Modemarke · estosingularis.com",
   "x.e1d": "Eine Website und ein Onlineshop für Streetwear in limitierter Auflage, mit einem klaren Weg vom ersten Foto bis zum Warenkorb.",
@@ -737,34 +604,11 @@ const translations = {
   "x.shop": "Shop",
   "x.e1c": "Exclusive design by Joy, our in-house design artist",
   "x.e1v": "estosingularis.com ansehen →",
-  "x.e2t": "Kurbitscaféet",
-  "x.e2s": "Café & Bäckerei in Dalarna · erfundener Betrieb",
-  "x.e2l1": "Öffnungszeiten ganz oben, statt „siehe Facebook“",
-  "x.e2l2": "Die Speisekarte mit Preisen, lesbar ohne Zoomen",
-  "x.e2l3": "Ein Button zum Anrufen und Bestellen, und ein Layout, das aufs Handy passt",
-  "x.e3t": "Lavhedens Camping & Stugor",
-  "x.e3s": "Campingplatz & Hütten in Dalarna · erfundener Betrieb",
-  "x.e3l1": "Ein klarer Button „Boka nu“ (jetzt buchen) auf jedem Bildschirm",
-  "x.e3l2": "Saison, Öffnungszeiten der Rezeption und Check-in an einer Stelle",
-  "x.e3l3": "Hütten, Stellplätze und Preise nebeneinander, mobilfreundlich und schnell",
-  "x.before": "Vorher",
-  "x.after": "Nachher: Konzeptentwurf",
-  "x.note": "Das Café und der Campingplatz wurden für diese Seite erfunden. Es sind Konzeptentwürfe, keine Kundenarbeiten.",
   "x.ctah": "Möchtest du eine Skizze deiner eigenen Startseite sehen?",
   "x.ctap": "Buche ein kostenloses einstündiges Gespräch oder antworte einfach auf meine E-Mail. Ich zeige dir ehrlich, was ich ändern würde.",
   "alt.e1h": "Esto Singularis Startseite auf einem Desktop-Bildschirm",
   "alt.e1shop": "Esto Singularis Shop mit der Kollektion Drop 01",
-  "alt.cbd": "Alte Café-Startseite am Desktop, vorher",
-  "alt.cbm": "Alte Café-Startseite am Handy, vorher",
-  "alt.cad": "Neuer Konzeptentwurf der Café-Startseite am Desktop",
-  "alt.cam": "Neuer Konzeptentwurf der Café-Startseite am Handy",
-  "alt.kbd": "Alte Camping-Startseite am Desktop, vorher",
-  "alt.kbm": "Alte Camping-Startseite am Handy, vorher",
-  "alt.kad": "Neuer Konzeptentwurf der Camping-Startseite am Desktop",
-  "alt.kam": "Neuer Konzeptentwurf der Camping-Startseite am Handy",
-  "x.desk": "Desktop",
-  "x.mob": "Mobil",
-  "x.view": "Konzept ansehen →"
+  "x.more": "Weitere Kundenprojekte folgen in Kürze."
  }
 };
 function applyLang(lang){
